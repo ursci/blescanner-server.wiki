@@ -1,13 +1,16 @@
 # ble-scanner-server architecture
 ## API server
 ### 概要
-**美術館のフロアの混雑度を計測したい**
+**美術館のフロアの混雑度を計測したい(Calculate the congestion degree of the museum**
 
-- 方法 → フロアの真ん中にRasberryPi(若しくはAndroid端末)を設置し、部屋にいる来客者のAndroid端末が発するBluetoothを検知し、フロアの混雑度を図る。
+- 方法 → フロアの真ん中にRasberryPi(若しくはAndroid端末)を設置し、部屋にいる来客者のAndroid端末が発するBluetoothを検知し、フロアの混雑度を図る
 
+Put the Android phone in front of the room(gateway) and detect the number of people by scanning the BLE advertisement.
 
 - 何を取得したい? → フロアにいる人の数(混雑度)
               → 時間帯ごとのデータ(タイムラインは必要)?
+
+Do we need a timeline for each floor?
 
 ### Device Log (Logs that sent from user's device and send to server via gateway)
 #### Create new log (フロアに設定しているgatewayからサーバーにログを送る)
